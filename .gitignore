@@ -1,0 +1,24 @@
+Python
+
+pycache/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+
+Flask/Development
+
+instance/
+.flaskenv
+
+Editor/OS Files
+
+.DS_Store
+.vscode/
+
+Output da API
+
+*_convertido.json
